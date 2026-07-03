@@ -1,0 +1,6 @@
+ticket_id,account_id,status,opened_date
+T-2001,ACC-1001,Open,2026-06-28
+T-2002,ACC-1002,Open,2026-06-29
+T-2003,ACC-1003,Open,2026-06-30
+T-2004,ACC-1001,Open,2026-07-01
+T-2005,ACC-1004,Open,2026-07-01
